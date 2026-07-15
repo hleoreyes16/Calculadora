@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-07-03",
+    "macrostructure": "Catalogue (app-adapted: package grid + quote builder)",
+    "theme": "custom",
+    "theme_axes": "light / grotesk-sans / cool",
+    "vibe": "marca cian-violeta, precisa, clara",
+    "enrichment": "none",
+    "nav": "N9 edge-aligned",
+    "footer": "Ft2 inline",
+    "brief": "Cotizador NEXT Studio · calculadora de precios para clientes (Next.js)"
+  },
+  {
+    "date": "2026-07-03",
+    "macrostructure": "Workbench (app-adapted two-pane calculator)",
+    "theme": "custom",
+    "theme_axes": "light / geometric-sans / cool",
+    "vibe": "brand gradient, cool, precise, internal tool",
+    "enrichment": "none",
+    "brief": "Cotizador · calculadora interna de costos de servicios creativos (Next.js)"
+  }
+]

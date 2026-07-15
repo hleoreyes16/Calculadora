@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "cotizador",
+      "runtimeExecutable": "zsh",
+      "runtimeArgs": ["-lc", "source ~/.nvm/nvm.sh && nvm use 20 >/dev/null && exec npm run dev"],
+      "port": 3000
+    }
+  ]
+}

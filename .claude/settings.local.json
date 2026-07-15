@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/hleoreyes/Downloads/**)",
+      "Bash(unzip -l \"/Users/hleoreyes/Downloads/paquetes_precios.numbers\")",
+      "Bash(python3 -c \"import numbers_parser\")",
+      "Bash(python3 -m venv venv)",
+      "Bash(./venv/bin/pip install *)",
+      "Bash(/private/tmp/claude-501/-Users-hleoreyes-Documents-MyWork-Calculadora/15249e4a-1e86-46a7-b37e-39c15d16ed43/scratchpad/venv/bin/python3 -)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:3000)",
+      "Bash(node_modules/.bin/next --version)",
+      "Bash(node -e \"console.log\\('node ok'\\)\")",
+      "Bash(time node node_modules/next/dist/bin/next --version)",
+      "Bash(npm view *)",
+      "Bash(timeout 5 cat /Users/hleoreyes/Documents/MyWork/Calculadora/package.json)",
+      "Bash(brctl status *)",
+      "Bash(brctl download *)",
+      "Bash(xargs ls -lO)",
+      "Bash(xargs -0 ls -lO)",
+      "Bash(mdfind -onlyin ~/Downloads -onlyin ~/Documents -onlyin ~/Desktop 'kMDItemFSName == \"*next*\"c && \\(kMDItemFSName == \"*.png\" || kMDItemFSName == \"*.svg\" || kMDItemFSName == \"*.jpg\" || kMDItemFSName == \"*.jpeg\" || kMDItemFSName == \"*.webp\"\\)')",
+      "Bash(mdfind -onlyin ~/Downloads -onlyin ~/Documents -onlyin ~/Desktop 'kMDItemFSName == \"*studio*\"c && \\(kMDItemFSName == \"*.png\" || kMDItemFSName == \"*.svg\" || kMDItemFSName == \"*.jpg\" || kMDItemFSName == \"*.webp\"\\)')",
+      "Bash(mdfind -onlyin ~/Downloads -onlyin ~/Documents -onlyin ~/Desktop 'kMDItemFSName == \"*logo*\"c')",
+      "Bash(sips -g pixelWidth -g pixelHeight \"/Users/hleoreyes/Documents/nextstdio/style guide/NextStdio.png\" \"/Users/hleoreyes/Documents/nextstdio/style guide/Next Stdio Logo Blanco.png\")",
+      "Bash(cp NextStdio.png \"Next Stdio Logo Blanco.png\" \"NextStdio 4x.png\" \"next logo.png\" /private/tmp/claude-501/-Users-hleoreyes-Documents-MyWork-Calculadora/dc950479-cc42-4f97-8cae-af1d5188a987/scratchpad/)",
+      "Bash(sips -g pixelWidth -g pixelHeight /private/tmp/claude-501/-Users-hleoreyes-Documents-MyWork-Calculadora/dc950479-cc42-4f97-8cae-af1d5188a987/scratchpad/NextStdio.png)",
+      "Bash(mkdir -p public && cp \"/Users/hleoreyes/Documents/nextstdio/style guide/NextStdio.png\" public/logo-next-studio.png && file public/logo-next-studio.png)"
+    ]
+  }
+}
